@@ -224,7 +224,7 @@ var returnAddresses = await _client.GetOrderReturnAddresses();
 ```
 
 ### GetDeliveryNote
-Generate a delivery note as a PDF [Official documentation](https://connect.marketplace.cdon.com/help/api#delivery%20note/post/deliverynote)
+Generate a delivery note as a PDF. [Official documentation](https://connect.marketplace.cdon.com/help/api#delivery%20note/post/deliverynote)
 
 ```
 var orderDeliveryNote = new OrderDeliveryNote
