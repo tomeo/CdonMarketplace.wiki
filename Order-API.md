@@ -215,3 +215,10 @@ Gets an updated list of available package carriers and their id. [Official docum
 ```
 var packageCarriers  = await _client.GetPackageCarriers();
 ```
+
+### GetOrderReturnAddresses
+Get a list of all available returnaddresses to use when creating delivery notes [Official documentation](https://connect.marketplace.cdon.com/help/api#delivery%20note/get/returnaddress)
+
+```
+var returnAddresses = await _client.GetOrderReturnAddresses();
+```
