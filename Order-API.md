@@ -183,3 +183,21 @@ var orderShipping = new OrderShipping
 };
 var order = await _client.ShipOrderRows(orderShipping);
 ```
+
+### ChargeNpuFee
+Marks one or several order rows to charge NPU fee for and returns the altered order. [Official documentation](https://connect.marketplace.cdon.com/help/api#orders/post/npu/chargenpufee)
+
+```
+var npuFee = new OrderNpuFee
+{
+  OrderId = 12345678,
+  Products = new [] {
+    new OrderNpuFeeRow
+    {
+       OrderRowId = 1,
+       NpuQuantity = 1,
+    }
+  }
+};
+var order = await _client.ChargeNpuFee(npuFee);
+```
