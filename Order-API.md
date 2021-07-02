@@ -15,3 +15,17 @@ services.AddSingleton<IOrderApiClient>(
         Environment.GetEnvironmentVariable("CDON_ORDER_BASEURI"),
         Environment.GetEnvironmentVariable("CDON_APIKEY")));
 ```
+
+## Using IOrderApiClient
+```cs
+public class CdonHandler
+{
+    private readonly IOrderApiClient _client;
+
+    public async Task HandlePendingOrders()
+    {
+        var pendingOrders = await _client.GetAllPendingOrders();
+        // Handle the orders
+    }
+}
+```
