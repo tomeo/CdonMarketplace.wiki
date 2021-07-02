@@ -229,7 +229,7 @@ Generate a delivery note as a PDF [Official documentation](https://connect.marke
 ```
 var orderDeliveryNote = new OrderDeliveryNote
 {
-  OrderId = "12345678",
+  OrderId = 12345678,
   DeliveryNoteRows = new []
   {
     new OrderDeliveryNoteRow {
