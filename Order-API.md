@@ -222,3 +222,23 @@ Get a list of all available returnaddresses to use when creating delivery notes 
 ```
 var returnAddresses = await _client.GetOrderReturnAddresses();
 ```
+
+### GetDeliveryNote
+Generate a delivery note as a PDF [Official documentation](https://connect.marketplace.cdon.com/help/api#delivery%20note/post/deliverynote)
+
+```
+var orderDeliveryNote = new OrderDeliveryNote
+{
+  OrderId = "12345678",
+  DeliveryNoteRows = new []
+  {
+    new OrderDeliveryNoteRow {
+      ProductId = "your_sku",
+      ProductName = "name_of_product",
+      Quantity = 1,
+    }
+  },
+  AddressId = // An addressId from GetOrderReturnAddresses
+};
+var deliveryNote = await _client.GetDeliveryNote();
+```
