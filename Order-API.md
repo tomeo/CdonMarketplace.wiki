@@ -74,7 +74,7 @@ var order = await _client.FulfillOrderRows(fulfillment);
 ```
 
 ### ReturnOrderRows
-Returns one or several items on an order. [Official documentation](https://connect.marketplace.cdon.com/help/api#orders/post/orderreturn)
+Returns one or several items on an order and returns the altered order. [Official documentation](https://connect.marketplace.cdon.com/help/api#orders/post/orderreturn)
 
 ```
 var orderReturn = new OrderReturn
@@ -91,3 +91,20 @@ var orderReturn = new OrderReturn
 var order = await _client.ReturnOrderRows(orderReturn );
 ```
 
+### CancelOrderRows
+Cancels one or several rows on an order and returns the altered order. [Official documentation](https://connect.marketplace.cdon.com/help/api#orders/post/ordercancel)
+
+```
+var orderCancel = new OrderCancel
+{
+  OrderId = 12345678,
+  Rows = new [] {
+    new OrderCancelRow
+    {
+       OrderRowId = 1,
+       QuantityToCancel = 1,
+    }
+  }
+};
+var order = await _client.CancelOrderRows(orderCancel);
+```
