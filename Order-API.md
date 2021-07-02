@@ -129,7 +129,7 @@ var order = await _client.WritedownOrderRows(orderWritedown);
 ```
 
 ### PackageOrderRows
-Update package carrier information one or several rows of an order and returns the altered order. [Official documentation](https://connect.marketplace.cdon.com/help/api#orders/post/orderpackage)
+Updates package carrier information one or several rows of an order and returns the altered order. [Official documentation](https://connect.marketplace.cdon.com/help/api#orders/post/orderpackage)
 
 ```
 var orderPackage = new OrderPackage
@@ -145,4 +145,22 @@ var orderPackage = new OrderPackage
   }
 };
 var order = await _client.PackageOrderRows(orderPackage);
+```
+
+### PickOrderRows
+Marks one or several rows of an order as picked and returns the altered order. [Official documentation](https://connect.marketplace.cdon.com/help/api#orders/post/orderpicking)
+
+```
+var orderPicking = new OrderPicking
+{
+  OrderId = 12345678,
+  Rows = new [] {
+    new OrderPickingRow
+    {
+       OrderRowId = 1,
+       QuantityToPick = 1,
+    }
+  }
+};
+var order = await _client.PickOrderRows(orderPicking);
 ```
