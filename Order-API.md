@@ -209,3 +209,9 @@ Retracts a previously issued NPU fee and returns the altered order. [Official do
 var order = await _client.RetractNpuFee(12345678);
 ```
 
+### GetPackageCarriers
+Gets an updated list of available package carriers and their id. [Official documentation](https://connect.marketplace.cdon.com/help/api#orders/get/packagecarrier)
+
+```
+var packageCarriers  = await _client.GetPackageCarriers();
+```
