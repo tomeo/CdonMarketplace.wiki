@@ -12,8 +12,8 @@ In Startup.cs:
 ```cs
 services.AddSingleton<IOrderApiClient>(
     new OrderApiClient(
-        Environment.GetEnvironmentVariable("CDON_ORDER_BASEURI"),
-        Environment.GetEnvironmentVariable("CDON_APIKEY")));
+        "<CDON_ORDER_BASEURI>",
+        "<YOUR_CDON_APIKEY>"));
 ```
 
 ## Using IOrderApiClient
