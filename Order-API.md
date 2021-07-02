@@ -47,7 +47,7 @@ var pendingOrders = _client.GetAllPendingOrders();
 ```
 
 ### GetOrder
-Fetches a specific order. [Official documentation](https://connect.marketplace.cdon.com/help/api#orders/get/order/{orderId})
+Fetches a specific order. [Official documentation](https://connect.marketplace.cdon.com/help/api#orders/get/order/%7BorderId%7D)
 
 ```
 var pendingOrders = _client.GetOrder(12345678);
