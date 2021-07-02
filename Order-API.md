@@ -201,3 +201,11 @@ var npuFee = new OrderNpuFee
 };
 var order = await _client.ChargeNpuFee(npuFee);
 ```
+
+### RetractNpuFee
+Retracts a previously issued NPU fee and returns the altered order. [Official documentation](https://connect.marketplace.cdon.com/help/api#orders/post/npu/retractnpufee/{orderId})
+
+```
+var order = await _client.RetractNpuFee(12345678);
+```
+
