@@ -108,3 +108,22 @@ var orderCancel = new OrderCancel
 };
 var order = await _client.CancelOrderRows(orderCancel);
 ```
+
+### WritedownOrderRows
+Performs a writedown one or several rows of an order and returns the altered order. [Official documentation](https://connect.marketplace.cdon.com/help/api#orders/post/orderwritedown)
+
+```
+var orderWritedown = new OrderWritedown
+{
+  OrderId = 12345678,
+  Rows = new [] {
+    new OrderWritedownRow
+    {
+       OrderRowId = 1,
+       QuantityToWriteDown = 1,
+       WriteDownAmountPerItem = 3,
+    }
+  }
+};
+var order = await _client.WritedownOrderRows(orderWritedown);
+```
