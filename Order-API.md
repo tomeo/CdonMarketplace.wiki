@@ -52,3 +52,23 @@ Fetches a specific order. [Official documentation](https://connect.marketplace.c
 ```
 var pendingOrders = _client.GetOrder(12345678);
 ```
+
+### FulfillOrderRows
+Will mark the supplied rows as delivered and returns the altered order. [Official documentation](https://connect.marketplace.cdon.com/help/api#orders/post/orderdelivery)
+
+```
+var fulfillment = new OrderFulfillment
+{
+  OrderId = 12345678,
+  Products = new [] {
+    new OrderFulfillmentRow
+    {
+       OrderRowId = 1,
+       QuantityToDeliver = 1,
+       PackageId = "YOUR_TRACKING_ID",
+       PackageCarrierId = // Get all package carriers using GetPackageCarriers
+    }
+  }
+};
+var order = _client.FulfillOrderRows(fulfillment);
+```
