@@ -35,5 +35,20 @@ public class CdonHandler
 ### GetPendingOrders
 Fetches pending orders, maximum of 200 per request. [Official documentation](https://connect.marketplace.cdon.com/help/api#orders/get/order)
 
+```
+var pendingOrders = _client.GetPendingOrders();
+```
+
 ### GetAllPendingOrders
 Fetches orders from `GetPendingOrders` until there are not more orders to fetch.
+
+```
+var pendingOrders = _client.GetAllPendingOrders();
+```
+
+### GetOrder
+Fetches a specific order. [Official documentation](https://connect.marketplace.cdon.com/help/api#orders/get/order/{orderId})
+
+```
+var pendingOrders = _client.GetOrder(12345678);
+```
