@@ -29,3 +29,11 @@ public class CdonHandler
     }
 }
 ```
+
+## Methods
+
+### GetPendingOrders
+Fetches pending orders, maximum of 200 per request. [Official documentation](https://connect.marketplace.cdon.com/help/api#orders/get/order)
+
+### GetAllPendingOrders
+Fetches orders from `GetPendingOrders` until there are not more orders to fetch.
