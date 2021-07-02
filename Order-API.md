@@ -127,3 +127,22 @@ var orderWritedown = new OrderWritedown
 };
 var order = await _client.WritedownOrderRows(orderWritedown);
 ```
+
+### PackageOrderRows
+Update package carrier information one or several rows of an order and returns the altered order. [Official documentation](https://connect.marketplace.cdon.com/help/api#orders/post/orderpackage)
+
+```
+var orderPackage = new OrderPackage
+{
+  OrderId = 12345678,
+  Rows = new [] {
+    new OrderPackageRow
+    {
+       OrderRowId = 1,
+       PackageId = "YOUR_TRACKING_ID",
+       PackageCarrierId = // Get all package carriers using GetPackageCarriers
+    }
+  }
+};
+var order = await _client.PackageOrderRows(orderPackage);
+```
