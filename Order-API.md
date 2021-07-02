@@ -6,7 +6,7 @@ The base URL should be set to https://admin.marketplace.cdon.com.
 
 # OrderApiClient
 
-Setup depedency injection of IOrderApiClient:
+Setup dependency injection of IOrderApiClient:
 
 In Startup.cs:
 ```cs
