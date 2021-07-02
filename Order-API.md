@@ -72,3 +72,22 @@ var fulfillment = new OrderFulfillment
 };
 var order = await _client.FulfillOrderRows(fulfillment);
 ```
+
+### ReturnOrderRows
+Returns one or several items on an order. [Official documentation](https://connect.marketplace.cdon.com/help/api#orders/post/orderreturn)
+
+```
+var orderReturn = new OrderReturn
+{
+  OrderId = 12345678,
+  Products = new [] {
+    new OrderReturnRow
+    {
+       OrderRowId = 1,
+       QuantityToReturn = 1,
+    }
+  }
+};
+var order = await _client.ReturnOrderRows(orderReturn );
+```
+
