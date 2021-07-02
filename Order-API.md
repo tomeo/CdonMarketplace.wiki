@@ -164,3 +164,22 @@ var orderPicking = new OrderPicking
 };
 var order = await _client.PickOrderRows(orderPicking);
 ```
+
+### ShipOrderRows
+Assigns an estimated date for when the order will be shipped from your warehouse and returns the altered order. [Official documentation](https://connect.marketplace.cdon.com/help/api#orders/post/ordershipping)
+
+```
+var orderShipping = new OrderShipping
+{
+  OrderId = 12345678,
+  Products = new [] {
+    new OrderShippingRow
+    {
+       OrderRowId = 1,
+       QuantityToShip = 1,
+       ShippingDate = // DateTime instance containing date and time of estimated shipping time
+    }
+  }
+};
+var order = await _client.ShipOrderRows(orderShipping);
+```
