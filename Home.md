@@ -1,5 +1,6 @@
 # CDONMarketplace: A .NET library for CDON Marketplace
-![Nuget version](https://img.shields.io/nuget/vpre/CdonMarketplace?style=plastic)
+![Nuget version](https://img.shields.io/nuget/vpre/CdonMarketplace)
+![Nuget downloads](https://img.shields.io/nuget/dt/CdonMarketplace)
 
 CDONMarketplace is a .NET library that enables you to authenticate and make API calls to CDON Marketplace. It's great for building custom CDON Marketplace Apps using C# and .NET. You can quickly and easily get up and running with CDON Marketplace using this library.
 
