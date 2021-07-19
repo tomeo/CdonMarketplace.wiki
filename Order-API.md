@@ -40,7 +40,7 @@ var pendingOrders = await _client.GetPendingOrders();
 ```
 
 ### GetAllPendingOrders
-Fetches orders from `GetPendingOrders` until there are not more orders to fetch.
+Fetches orders from `GetPendingOrders`, in batches of 200, until there are not more orders to fetch.
 
 ```
 var pendingOrders = await _client.GetAllPendingOrders();
