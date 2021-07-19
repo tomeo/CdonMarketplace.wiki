@@ -8,7 +8,7 @@ CDONMarketplace is a .NET library that enables you to authenticate and make API 
 
 CDONMarketplace is available on NuGet. Use the package manager console in Visual Studio to install it:
 ```
-Install-Package CdonMarketplace -Version 2.0.0-alpha6
+Install-Package CdonMarketplace -Version 2.0.0-alpha7
 ```
 
 If you're using .NET Core, you can use the dotnet command from your favorite shell:
@@ -30,4 +30,4 @@ The CDONMarketplace Nuget package versions follow [Semantic Versioning](https://
 
 | CDONMarketplace Nuget Package version | Order API-version | Product API-version |
 |---|---|---|
-| 2.0.0-alpha6 | 1.0 | 4.9.0 |
+| 2.0.0-alpha7 | 1.0 | 4.9.0 |
