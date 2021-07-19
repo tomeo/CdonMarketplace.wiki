@@ -20,6 +20,6 @@ Please note that CDON *does not* employ semantic versioning for their APIs. The 
 
 The CDONMarketplace Nuget package versions follow [Semantic Versioning](https://semver.org/).
 
-| Package version | Order API-version | Product API-version |
+| CDONMarketplace Nuget Package version | Order API-version | Product API-version |
 |---|---|---|
 | 2.0.0-alpha6 | 1.0 | 4.9.0 |
