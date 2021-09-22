@@ -4,6 +4,8 @@ You will find your API-Key at the bottom of the [Connect Help Page](https://conn
 
 The base URL should be set to https://mis..cdon.com, which is not the same URL that is used for the Order API.
 
+## Product model
+
 The product API uses four different types to describe a product:
 
 | Type         | Description                            |
