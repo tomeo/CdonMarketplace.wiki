@@ -2,7 +2,7 @@ To interact with the Product API you will need the API base URL and your API-key
 
 You will find your API-Key at the bottom of the [Connect Help Page](https://connect.marketplace.cdon.com/help). It is the same API-key that is used for the Order API.
 
-The base URL should be set to https://mis..cdon.com, which is not the same URL that is used for the Order API.
+The base URL should be set to https://mis.cdon.com, which is not the same URL that is used for the Order API.
 
 ## Product model
 
