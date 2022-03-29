@@ -96,7 +96,7 @@ var product = new CdonMarketplace.Product.Product
                     },
                     Value = new LanguageString
                     {
-                        Se = "My value,
+                        Se = "My value",
                         // Dk, En, No, Fi...
                     },
                 },
