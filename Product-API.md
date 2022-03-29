@@ -133,6 +133,36 @@ var product = new CdonMarketplace.Product.Product
             }
         }
     },
+    Discs = new List<Disc> 
+    {
+        new Disc 
+        {
+            Name = new LanguageString 
+            {
+                Se = "Disk 1"
+                // Dk, No, Fi...
+            },
+            Tracks = new List<Track> 
+            {
+                new Track 
+                {
+                    Title = new LanguageString 
+                    {
+                        Se = "Ljuv musik 1"
+                        // Dk, No, Fi...
+                    }
+                },
+                new Track 
+                {
+                    Title = new LanguageString 
+                    {
+                        Se = "Ljuv musik 2"
+                        // Dk, No, Fi...
+                    }
+                }
+            }
+        }
+    }
 }
 ```
 
