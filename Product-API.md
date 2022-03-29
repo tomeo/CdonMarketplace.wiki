@@ -38,11 +38,28 @@ var product = new CdonMarketplace.Product.Product
         Google = "187",
         Attributes = AttributeFactory.Create(new []{ ("shoes_type", "athletic_footwear-paddle_shoes") }),
     },
-    Description = new Description
+    FormattedDescription = new FormattedDescription
     {
-        Default = "Default description with HTML-support",
-        Se = "Swedish description with HTML-support",
-        // Dk, No, Fi...
+        Summary = new SummaryLanguageString
+        {
+            Se = "Your Swedish summary",
+            // Dk, En, No, Fi...
+        },
+        Sections = new DescriptionSections
+        {
+            Se = new List<DescriptionSection>()
+            {
+                new DescriptionSection
+                {
+                    Header = "An optional header",
+                    Body = new List<string> {
+                        "Paragraph one",
+                        "Paragraph two",
+                    },
+                },
+            },
+            // Dk, En, No, Fi...
+        },
     },
     Usp = new List<UspValue>
     {
@@ -58,6 +75,33 @@ var product = new CdonMarketplace.Product.Product
             Se = "Swedish USP 2",
             // Dk, No, Fi...
         }
+    },
+    Specifications = new List<Specification>
+    {
+        new Specification
+        {
+            Header = new LanguageString
+            {
+                Se = "Your header",
+                // Dk, En, No, Fi...
+            },
+            Rows = new List<SpecificationRow>
+            {
+                new SpecificationRow
+                {
+                    Name = new LanguageString
+                    {
+                        Se = "My name",
+                        // Dk, En, No, Fi...
+                    },
+                    Value = new LanguageString
+                    {
+                        Se = "My value,
+                        // Dk, En, No, Fi...
+                    },
+                },
+            },
+        },
     },
     Variants = new Variants
     {
